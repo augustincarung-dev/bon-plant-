@@ -1,5 +1,24 @@
 [
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/jeans-jack-jones-glenn-3474184",
+  "source": "Dealabs",
+  "titre": "Jean homme Jack & Jones Glenn",
+  "url": "https://www.dealabs.com/bons-plans/jeans-jack-jones-glenn-3474184",
+  "prix": 10.39,
+  "prix_txt": "10,39€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "10,39€ - Amazon Jeans Jack & Jones Glenn À propos de ce produit Type d'article : Jean slim Fermeture : Braguette à boutons Poches : Poches arrière, Poche pour l",
+  "ajoute": "2026-11-29T00:29:26+00:00",
+  "rang": 0,
+  "categorie": "Vêtements",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/only-sons-onsloom-slim-m-blue-6756-dnm-jeans-noos-jeans-jeans-homme-3474163",
   "source": "Dealabs",
   "titre": "Jeans homme Only & Sons Onsloom Slim M. Blue 6756 DNM",
@@ -154,7 +173,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
   "source": "Dealabs",
-  "titre": "102° - Doudoune Nike Sportswear All Day Play",
+  "titre": "122° - Doudoune Nike Sportswear All Day Play",
   "url": "https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
   "prix": 63.99,
   "prix_txt": "63,99€",
@@ -173,7 +192,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/unidays-veste-molleton-adidas-terrex-zip-integral-multi-essentials-du-xs-au-2xl-3473943",
   "source": "Dealabs",
-  "titre": "153° - [Unidays] Veste molleton Adidas Terrex zip intégral Multi Essentials du XS au 2XL",
+  "titre": "163° - [Unidays] Veste molleton Adidas Terrex zip intégral Multi Essentials du XS au 2XL",
   "url": "https://www.dealabs.com/bons-plans/unidays-veste-molleton-adidas-terrex-zip-integral-multi-essentials-du-xs-au-2xl-3473943",
   "prix": 17.0,
   "prix_txt": "17€",
@@ -192,7 +211,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/jack-jones-male-slim-fit-jeans-jjiglenn-jjoriginal-sq-270-noos-slim-fit-jeans-3473927",
   "source": "Dealabs",
-  "titre": "136° - Jean Slim fit Jack & Jones Jjiglenn Jjoriginal SQ 270 Noos - Plusieurs tailles disponibles",
+  "titre": "141° - Jean Slim fit Jack & Jones Jjiglenn Jjoriginal SQ 270 Noos - Plusieurs tailles disponibles",
   "url": "https://www.dealabs.com/bons-plans/jack-jones-male-slim-fit-jeans-jjiglenn-jjoriginal-sq-270-noos-slim-fit-jeans-3473927",
   "prix": 13.99,
   "prix_txt": "13,99€",
@@ -306,7 +325,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/doudoune-sans-coutures-uniqlo-3473670",
   "source": "Dealabs",
-  "titre": "120° - Doudoune sans coutures Uniqlo",
+  "titre": "128° - Doudoune sans coutures Uniqlo",
   "url": "https://www.dealabs.com/bons-plans/doudoune-sans-coutures-uniqlo-3473670",
   "prix": 169.9,
   "prix_txt": "169,90€",
@@ -1479,6 +1498,25 @@
   "ajoute": "2026-11-26T05:40:06+00:00",
   "rang": 0,
   "categorie": "Vêtements",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-laser-tailles-du-405-au-485-3470197",
+  "source": "Dealabs",
+  "titre": "103° - Baskets Nike air Jordan 3 rétro Laser - tailles du 40,5 au 48,5",
+  "url": "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-laser-tailles-du-405-au-485-3470197",
+  "prix": 129.74,
+  "prix_txt": "129,74€",
+  "etat": "Neuf",
+  "vendeur": "BSTN",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "129,74€ - BSTN Cuir avec illustrations gravées au laser Touches en daim sur la pointe, le talon et le col Logo Nike Air gravé au laser sur le talon</li...",
+  "ajoute": "2026-11-29T00:29:26+00:00",
+  "rang": 1,
+  "categorie": "Chaussures",
   "score": 50
  },
  {
@@ -3189,6 +3227,25 @@
   "ajoute": "2026-11-26T16:45:00+00:00",
   "rang": 4,
   "categorie": "Maison",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/mallette-de-rangement-noire-yaheetech-pour-vinyles-33-tours-pour-50-albums-noir-couleur-argent-a-4079-eur-3474185",
+  "source": "Dealabs",
+  "titre": "Mallette de rangement Yaheetech pour Vinyles 33 Tours, 50 Albums (couleur Argent à 40,79 €)",
+  "url": "https://www.dealabs.com/bons-plans/mallette-de-rangement-noire-yaheetech-pour-vinyles-33-tours-pour-50-albums-noir-couleur-argent-a-4079-eur-3474185",
+  "prix": 40.84,
+  "prix_txt": "40,84€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "40,84€ - Amazon Étui avec Fermeture à Clé Mesurant 33 cm L × 18,5 cm l × 33,5 cm H, ce rangement vinyle conforme au format 33 tours ou de maxi 45 tours permetta",
+  "ajoute": "2026-11-29T00:29:26+00:00",
+  "rang": 5,
+  "categorie": "Autres",
   "score": 50
  },
  {
