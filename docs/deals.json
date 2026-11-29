@@ -173,7 +173,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
   "source": "Dealabs",
-  "titre": "154° - Doudoune Nike Sportswear All Day Play",
+  "titre": "155° - Doudoune Nike Sportswear All Day Play",
   "url": "https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
   "prix": 63.99,
   "prix_txt": "63,99€",
@@ -192,7 +192,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/unidays-veste-molleton-adidas-terrex-zip-integral-multi-essentials-du-xs-au-2xl-3473943",
   "source": "Dealabs",
-  "titre": "183° - [Unidays] Veste molleton Adidas Terrex zip intégral Multi Essentials du XS au 2XL",
+  "titre": "190° - [Unidays] Veste molleton Adidas Terrex zip intégral Multi Essentials du XS au 2XL",
   "url": "https://www.dealabs.com/bons-plans/unidays-veste-molleton-adidas-terrex-zip-integral-multi-essentials-du-xs-au-2xl-3473943",
   "prix": 17.0,
   "prix_txt": "17€",
@@ -325,7 +325,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/doudoune-sans-coutures-uniqlo-3473670",
   "source": "Dealabs",
-  "titre": "144° - Doudoune sans coutures Uniqlo",
+  "titre": "147° - Doudoune sans coutures Uniqlo",
   "url": "https://www.dealabs.com/bons-plans/doudoune-sans-coutures-uniqlo-3473670",
   "prix": 169.9,
   "prix_txt": "169,90€",
@@ -1731,7 +1731,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/air-jordan-1-taille-40-a-505-3473974",
   "source": "Dealabs",
-  "titre": "112° - Chaussures Air Jordan 1 - Taille 40 à 50.5",
+  "titre": "116° - Chaussures Air Jordan 1 - Taille 40 à 50.5",
   "url": "https://www.dealabs.com/bons-plans/air-jordan-1-taille-40-a-505-3473974",
   "prix": 83.99,
   "prix_txt": "83,99€",
@@ -3170,6 +3170,25 @@
   "ajoute": "2026-11-26T16:45:00+00:00",
   "rang": 4,
   "categorie": "Maison",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/lego-minifigurine-de-red-grand-format-3474228",
+  "source": "Dealabs",
+  "titre": "Lego Minifigurine de Red grand format",
+  "url": "https://www.dealabs.com/bons-plans/lego-minifigurine-de-red-grand-format-3474228",
+  "prix": 67.99,
+  "prix_txt": "67,99€",
+  "etat": "Neuf",
+  "vendeur": "Lego",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "67,99€ - Lego Transposez les souvenirs de jeux Pokémon des enfants dans le monde réel avec le jouet de construction Minifigurine de Red grand format (40868) pou",
+  "ajoute": "2026-11-29T04:38:20+00:00",
+  "rang": 5,
+  "categorie": "Autres",
   "score": 50
  },
  {
