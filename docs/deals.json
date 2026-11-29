@@ -1,5 +1,24 @@
 [
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/lhomme-lacoste-eau-de-toilette-50-ml-3474246",
+  "source": "Dealabs",
+  "titre": "L’homme Lacoste - Eau de toilette 50 ml",
+  "url": "https://www.dealabs.com/bons-plans/lhomme-lacoste-eau-de-toilette-50-ml-3474246",
+  "prix": 29.9,
+  "prix_txt": "29,90€",
+  "etat": "Neuf",
+  "vendeur": "Showroomprivé",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "29,90€ - Showroomprivé Eau de toilette L’homme de Lacoste. Notes de tête : mandarine, rhubarbe, orange douce, coing Notes de cœur : gingembre, amande, poivre no",
+  "ajoute": "2026-11-29T06:26:01+00:00",
+  "rang": 0,
+  "categorie": "Vêtements",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/jeans-jack-jones-glenn-3474184",
   "source": "Dealabs",
   "titre": "Jean homme Jack & Jones Glenn",
@@ -173,7 +192,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
   "source": "Dealabs",
-  "titre": "158° - Doudoune Nike Sportswear All Day Play",
+  "titre": "175° - Doudoune Nike Sportswear All Day Play",
   "url": "https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
   "prix": 63.99,
   "prix_txt": "63,99€",
@@ -1482,28 +1501,9 @@
   "score": 50
  },
  {
-  "id": "dealabs:https://www.dealabs.com/bons-plans/jeu-de-construction-lego-speed-champions-flash-mcqueen-77255-3469671",
-  "source": "Dealabs",
-  "titre": "125° - Lego Speed Champions 77255 Flash McQueen",
-  "url": "https://www.dealabs.com/bons-plans/jeu-de-construction-lego-speed-champions-flash-mcqueen-77255-3469671",
-  "prix": 17.9,
-  "prix_txt": "17,90€",
-  "etat": "Neuf",
-  "vendeur": "Amazon",
-  "note_vendeur": null,
-  "image": "",
-  "alerte": true,
-  "remise": 0,
-  "info": "17,90€ - Amazon Même prix que le dernier deal (<a href=\"https://www.dealabs.com/bons-plans/jeu-de-construction-lego-speed-champions-flash-mcqueen-77255-3431949.",
-  "ajoute": "2026-11-26T05:40:06+00:00",
-  "rang": 0,
-  "categorie": "Vêtements",
-  "score": 50
- },
- {
   "id": "dealabs:https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-laser-tailles-du-405-au-485-3470197",
   "source": "Dealabs",
-  "titre": "114° - Baskets Nike air Jordan 3 rétro Laser - tailles du 40,5 au 48,5",
+  "titre": "120° - Baskets Nike air Jordan 3 rétro Laser - tailles du 40,5 au 48,5",
   "url": "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-laser-tailles-du-405-au-485-3470197",
   "prix": 129.74,
   "prix_txt": "129,74€",
@@ -1731,7 +1731,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/air-jordan-1-taille-40-a-505-3473974",
   "source": "Dealabs",
-  "titre": "118° - Chaussures Air Jordan 1 - Taille 40 à 50.5",
+  "titre": "124° - Chaussures Air Jordan 1 - Taille 40 à 50.5",
   "url": "https://www.dealabs.com/bons-plans/air-jordan-1-taille-40-a-505-3473974",
   "prix": 83.99,
   "prix_txt": "83,99€",
