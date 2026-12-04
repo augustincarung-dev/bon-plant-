@@ -1,5 +1,24 @@
 [
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/veste-hiver-vtt-manches-longues-fitte-rockrider-bleu-nuit-taille-s-au-xxxl-3477479",
+  "source": "Dealabs",
+  "titre": "100° - Veste VTT Hiver à Manches Longues Fitté Rockrider - Bleu Nuit, Tailles du S au 3XL",
+  "url": "https://www.dealabs.com/bons-plans/veste-hiver-vtt-manches-longues-fitte-rockrider-bleu-nuit-taille-s-au-xxxl-3477479",
+  "prix": 39.99,
+  "prix_txt": "39,99€",
+  "etat": "Neuf",
+  "vendeur": "Decathlon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "39,99€ - Decathlon Veste hiver VTT manches longues homme ROCKRIDER – Bleu nuit Continuez à rouler en VTT même lorsque les températures chutent avec cet...",
+  "ajoute": "2026-12-04T05:48:19+00:00",
+  "rang": 0,
+  "categorie": "Vêtements",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/pack-logitech-g-volant-et-pedales-g923-ps5-ps4-pc-levier-de-vitesse-pc-ps5-xbox-serie-xs-gran-turismo-7-jeu-ps5-3478215",
   "source": "Dealabs",
   "titre": "Pack - LOGITECH G - Volant et pédales G923 - PS5, PS4, PC + Levier de vitesse - PC, PS5, Xbox série X/S + Gran Turismo 7 - Jeu PS5",
@@ -97,7 +116,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/billet-de-train-ouigo-train-classique-de-paris-austerlitz-vers-bordeaux-saint-jean-des-16eur-plusieurs-dates-ex-5-janvier-2027-3478085",
   "source": "Dealabs",
-  "titre": "146° - Billet de train OUIGO Train Classique de Paris Austerlitz vers Bordeaux Saint-Jean dès 16€ - Plusieurs dates Ex : 5 janvier 2027",
+  "titre": "163° - Billet de train OUIGO Train Classique de Paris Austerlitz vers Bordeaux Saint-Jean dès 16€ - Plusieurs dates Ex : 5 janvier 2027",
   "url": "https://www.dealabs.com/bons-plans/billet-de-train-ouigo-train-classique-de-paris-austerlitz-vers-bordeaux-saint-jean-des-16eur-plusieurs-dates-ex-5-janvier-2027-3478085",
   "prix": 16.0,
   "prix_txt": "16€",
@@ -1009,7 +1028,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/new-balance-1000d-slate-grey-3477896",
   "source": "Dealabs",
-  "titre": "151° - Baskets New Balance 1000D slate grey",
+  "titre": "155° - Baskets New Balance 1000D slate grey",
   "url": "https://www.dealabs.com/bons-plans/new-balance-1000d-slate-grey-3477896",
   "prix": 60.0,
   "prix_txt": "60€",
@@ -1762,25 +1781,6 @@
   "remise": 0,
   "info": "59,99€ - Private Sport Shop Description Véritable icône intemporelle, la Nike Air Force 1 '07 \"Florette\" pour femme sublime sa silhouette culte grâce à un cuir ",
   "ajoute": "2026-12-01T07:53:30+00:00",
-  "rang": 1,
-  "categorie": "Chaussures",
-  "score": 50
- },
- {
-  "id": "dealabs:https://www.dealabs.com/bons-plans/new-balance-9060-femme-chaussures-3475821",
-  "source": "Dealabs",
-  "titre": "New Balance 9060 - Femme Chaussures",
-  "url": "https://www.dealabs.com/bons-plans/new-balance-9060-femme-chaussures-3475821",
-  "prix": 90.0,
-  "prix_txt": "90€",
-  "etat": "Neuf",
-  "vendeur": "Foot Locker",
-  "note_vendeur": null,
-  "image": "",
-  "alerte": true,
-  "remise": 0,
-  "info": "90€ - Foot Locker Prix : 90,00 € au lieu de 189,99 € (-53 %) Lien direct : https://www.footlocker.fr/fr/product/new-balance-9060-femme-chaussures/315215922402.h",
-  "ajoute": "2026-12-01T05:43:37+00:00",
   "rang": 1,
   "categorie": "Chaussures",
   "score": 50
