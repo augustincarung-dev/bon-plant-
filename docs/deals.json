@@ -1,5 +1,24 @@
 [
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/rst-veste-moto-ete-pilot-evo-air-ce-homme-noir-du-s-au-xl-3478043",
+  "source": "Dealabs",
+  "titre": "113° - Veste moto homme été RST Pilot Evo Air CE, Noir - Du S au XL",
+  "url": "https://www.dealabs.com/bons-plans/rst-veste-moto-ete-pilot-evo-air-ce-homme-noir-du-s-au-xl-3478043",
+  "prix": 69.99,
+  "prix_txt": "69,99€",
+  "etat": "Neuf",
+  "vendeur": "Private Sport Shop",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "69,99€ - Private Sport Shop La veste RST Pilot Evo Air CE Homme (Noir) est un blouson moto d'été ventilé et léger, homologué CE classe AA. Protection : coudes N",
+  "ajoute": "2026-12-05T07:39:49+00:00",
+  "rang": 0,
+  "categorie": "Vêtements",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/pantalon-de-jogging-adidas-essentials-feelcozy-pour-homme-noir-du-s-au-xxl-3477563",
   "source": "Dealabs",
   "titre": "132° - Pantalon de Jogging Adidas Essentials Feelcozy - Noir, Gris ou Kaki, Tailles du S au XXL",
@@ -928,6 +947,25 @@
   "ajoute": "2026-12-02T07:55:07+00:00",
   "rang": 0,
   "categorie": "Vêtements",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/chaussures-femme-nike-air-force-one-07-daim-suede-ecru-du-355-au-425-3478939",
+  "source": "Dealabs",
+  "titre": "Chaussures femme NIKE Air Force One 07 Daim Suede Ecru du 35.5 au 42.5",
+  "url": "https://www.dealabs.com/bons-plans/chaussures-femme-nike-air-force-one-07-daim-suede-ecru-du-355-au-425-3478939",
+  "prix": 58.9,
+  "prix_txt": "58,90€",
+  "etat": "Neuf",
+  "vendeur": "Privé by Zalando",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "58,90€ - Privé by Zalando Occasion: loisirs Forme du talon: plat Bout de la chaussure: rond Largeur de chaussure: classique Motif: uni Fermeture: laçage Référen",
+  "ajoute": "2026-12-05T07:39:49+00:00",
+  "rang": 1,
+  "categorie": "Chaussures",
   "score": 50
  },
  {
