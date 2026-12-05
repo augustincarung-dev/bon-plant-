@@ -2,7 +2,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/parka-longue-a-capuche-homme-ted-lapidus-doublure-sherpa-2-coloris-tailles-s-m-xl-et-xxl-3479171",
   "source": "Dealabs",
-  "titre": "163° - Parka longue à capuche homme Ted Lapidus – Doublure sherpa, 2 coloris, tailles S, M, XL et XXL (stockomax.fr)",
+  "titre": "227° - Parka longue à capuche homme Ted Lapidus – Doublure sherpa, 2 coloris, tailles S, M, XL et XXL (stockomax.fr)",
   "url": "https://www.dealabs.com/bons-plans/parka-longue-a-capuche-homme-ted-lapidus-doublure-sherpa-2-coloris-tailles-s-m-xl-et-xxl-3479171",
   "prix": 24.99,
   "prix_txt": "24,99€",
@@ -947,6 +947,25 @@
   "ajoute": "2026-12-02T18:38:31+00:00",
   "rang": 0,
   "categorie": "Vêtements",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/chaussures-converse-chuck-taylor-all-star-ox-noir-unisexe-3479244",
+  "source": "Dealabs",
+  "titre": "Baskets Converse Unisexe Chuck Taylor All Star Ox - Noir",
+  "url": "https://www.dealabs.com/bons-plans/chaussures-converse-chuck-taylor-all-star-ox-noir-unisexe-3479244",
+  "prix": 37.9,
+  "prix_txt": "37,90€",
+  "etat": "Neuf",
+  "vendeur": "JoyBuy",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "37,90€ - JoyBuy Chaussures Converse classiques à prix intéressant (hors Vinted, Leboncoin,...) ! La Chuck Taylor All Star Classic est la chaussure la plus emblé",
+  "ajoute": "2026-12-05T17:50:10+00:00",
+  "rang": 1,
+  "categorie": "Chaussures",
   "score": 50
  },
  {
@@ -1954,6 +1973,25 @@
   "ajoute": "2026-12-02T20:40:54+00:00",
   "rang": 3,
   "categorie": "High-tech",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/urban-classic-long-puffer-coat-schwarz-du-s-au-5xl-3479238",
+  "source": "Dealabs",
+  "titre": "Coat Urban classic Long Puffer Schwarz - Tailles du S au 5XL",
+  "url": "https://www.dealabs.com/bons-plans/urban-classic-long-puffer-coat-schwarz-du-s-au-5xl-3479238",
+  "prix": 14.99,
+  "prix_txt": "14,99€",
+  "etat": "Neuf",
+  "vendeur": "PickSport",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "14,99€ - PickSport Pour hommes longs en pouf de la taille de la robe de la voltige (TB8705) L'URBAN CLASSICS Hommes LONG PUFFER COAT SCHWARZ (TB8705) associe un",
+  "ajoute": "2026-12-05T17:50:10+00:00",
+  "rang": 5,
+  "categorie": "Autres",
   "score": 50
  },
  {
