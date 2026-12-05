@@ -950,6 +950,25 @@
   "score": 50
  },
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/new-balance-509-mocha-3479294",
+  "source": "Dealabs",
+  "titre": "Chaussures New balance 509 mocha",
+  "url": "https://www.dealabs.com/bons-plans/new-balance-509-mocha-3479294",
+  "prix": 63.0,
+  "prix_txt": "63€",
+  "etat": "Neuf",
+  "vendeur": "New Balance",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "63€ - New Balance Belle paire de new balance qui passe à 63€ avec le code nbsale30",
+  "ajoute": "2026-12-05T20:17:59+00:00",
+  "rang": 1,
+  "categorie": "Chaussures",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/sneakers-adidas-enfant-grand-court-gris-taille-29-au-40-3479267",
   "source": "Dealabs",
   "titre": "Chaussures pour enfant Adidas Grand Court - gris, taille 29 au 40",
@@ -1085,7 +1104,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/gillet-dhydratation-salomon-active-skin-12-unisexe-avec-poche-du-xs-au-xl-3479038",
   "source": "Dealabs",
-  "titre": "120° - Gillet d'hydratation Salomon active skin 12 - avec poche, du XS au XL",
+  "titre": "159° - Gillet d'hydratation Salomon active skin 12 - avec poche, du XS au XL",
   "url": "https://www.dealabs.com/bons-plans/gillet-dhydratation-salomon-active-skin-12-unisexe-avec-poche-du-xs-au-xl-3479038",
   "prix": 62.9,
   "prix_txt": "62,90€",
@@ -1821,6 +1840,25 @@
   "ajoute": "2026-12-02T22:23:04+00:00",
   "rang": 1,
   "categorie": "Chaussures",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/capsules-de-protection-auditive-x2a-3m-peltor-jaune-noir-31-db-3479287",
+  "source": "Dealabs",
+  "titre": "Casque anti-bruit 3M Peltor - X2A, Jaune & Noir, 31 dB",
+  "url": "https://www.dealabs.com/bons-plans/capsules-de-protection-auditive-x2a-3m-peltor-jaune-noir-31-db-3479287",
+  "prix": 13.68,
+  "prix_txt": "13,68€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "13,68€ - Amazon Coussinets larges réduisent la pression sur les oreilles. Arceau isolé électriquement pour les environnements industriels. Design fin et compact",
+  "ajoute": "2026-12-05T20:17:59+00:00",
+  "rang": 3,
+  "categorie": "High-tech",
   "score": 50
  },
  {
