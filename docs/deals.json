@@ -1,8 +1,27 @@
 [
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/pull-femme-100-laine-merinos-uniqlo-a-2999-eur-au-lieu-de-3990-eur-eur-taille-xxs-axxl-3479756",
+  "source": "Dealabs",
+  "titre": "Pull gilet femme 100% en laine mérinos Uniqlo - taille XXS à XXL, Marron",
+  "url": "https://www.dealabs.com/bons-plans/pull-femme-100-laine-merinos-uniqlo-a-2999-eur-au-lieu-de-3990-eur-eur-taille-xxs-axxl-3479756",
+  "prix": 29.9,
+  "prix_txt": "29,90€",
+  "etat": "Neuf",
+  "vendeur": "Uniqlo",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "29,90€ - Uniqlo Du vrai mérinos, 100 % laine, à 29,9 € chez Uniqlo ✅ 100 % laine mérinos, sans mélange synthétique ✅ Lavable en machine (cycle délicat, 40 °C ma",
+  "ajoute": "2026-12-06T19:40:24+00:00",
+  "rang": 0,
+  "categorie": "Vêtements",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/veste-polaire-chaude-de-voile-decathlon-500-gris-noir-tailles-s-au-xxxl-3479683",
   "source": "Dealabs",
-  "titre": "137° - Veste polaire chaude de voile Decathlon 500 gris noir - tailles S au XXXL",
+  "titre": "174° - Veste polaire chaude de voile Decathlon 500 gris noir - tailles S au XXXL",
   "url": "https://www.dealabs.com/bons-plans/veste-polaire-chaude-de-voile-decathlon-500-gris-noir-tailles-s-au-xxxl-3479683",
   "prix": 24.49,
   "prix_txt": "24,49€",
@@ -116,7 +135,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/jean-slim-511-levis-pour-homme-3479560",
   "source": "Dealabs",
-  "titre": "198° - Jean Slim Homme 511 Levi's - Taille 34W/34L",
+  "titre": "212° - Jean Slim Homme 511 Levi's - Taille 34W/34L",
   "url": "https://www.dealabs.com/bons-plans/jean-slim-511-levis-pour-homme-3479560",
   "prix": 39.07,
   "prix_txt": "39,07€",
@@ -135,7 +154,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/selection-de-vestes-et-doudounes-nike-homme-en-promotion-ex-veste-a-capuche-nike-tech-vert-3479552",
   "source": "Dealabs",
-  "titre": "142° - Sélection de vestes et doudounes Nike homme en promotion - Ex : Veste à capuche Nike Tech vert",
+  "titre": "164° - Sélection de vestes et doudounes Nike homme en promotion - Ex : Veste à capuche Nike Tech vert",
   "url": "https://www.dealabs.com/bons-plans/selection-de-vestes-et-doudounes-nike-homme-en-promotion-ex-veste-a-capuche-nike-tech-vert-3479552",
   "prix": 29.9,
   "prix_txt": "29,90€",
@@ -1004,6 +1023,25 @@
   "ajoute": "2026-12-03T20:35:44+00:00",
   "rang": 0,
   "categorie": "Vêtements",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/chaussures-de-randonnee-adidas-terrex-anylander-noir-plusieurs-tailles-disponibles-3479761",
+  "source": "Dealabs",
+  "titre": "Chaussures de randonnée Adidas Terrex Anylander Noir - Plusieurs tailles disponibles",
+  "url": "https://www.dealabs.com/bons-plans/chaussures-de-randonnee-adidas-terrex-anylander-noir-plusieurs-tailles-disponibles-3479761",
+  "prix": 49.9,
+  "prix_txt": "49,90€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "49,90€ - Amazon Wander. Roam. Explorer. Lacez ces chaussures de randonnée adidas Terrex et explorez les hautes et basses, humides ou sèches. Une manchette mi-ha",
+  "ajoute": "2026-12-06T19:40:24+00:00",
+  "rang": 1,
+  "categorie": "Chaussures",
   "score": 50
  },
  {
