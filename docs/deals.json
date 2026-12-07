@@ -135,7 +135,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/veste-de-ski-millet-atna-peak-homme-3479880",
   "source": "Dealabs",
-  "titre": "Veste de ski Millet Atna Peak homme (millet.com)",
+  "titre": "130° - Veste de ski Millet Atna Peak homme (millet.com)",
   "url": "https://www.dealabs.com/bons-plans/veste-de-ski-millet-atna-peak-homme-3479880",
   "prix": 185.0,
   "prix_txt": "185€",
@@ -1064,6 +1064,25 @@
   "score": 50
  },
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/new-balance-1000-3480431",
+  "source": "Dealabs",
+  "titre": "Chaussures New Balance 1000 - Tailles du 36 au 46.5",
+  "url": "https://www.dealabs.com/bons-plans/new-balance-1000-3480431",
+  "prix": 85.0,
+  "prix_txt": "85€",
+  "etat": "Neuf",
+  "vendeur": "New Balance",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "85€ - New Balance Détails du produit Caractéristiques Combinaison de polyuréthane et de semelle intermédiaire ABZORB, avec amorti ABZORB au talon et à l'avant-p",
+  "ajoute": "2026-12-07T15:32:51+00:00",
+  "rang": 1,
+  "categorie": "Chaussures",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/converse-sport-casual-ox-vintage-white-du-36-au-465-3480392",
   "source": "Dealabs",
   "titre": "Converse Sport Casual Ox Vintage White du 36 au 46.5",
@@ -1142,7 +1161,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-6-og-white-infrared-du-40-au-45-3480199",
   "source": "Dealabs",
-  "titre": "Baskets Nike Air Jordan 6 OG White Infrared - Du 40 au 45",
+  "titre": "102° - Baskets Nike Air Jordan 6 OG White Infrared - Du 40 au 45",
   "url": "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-6-og-white-infrared-du-40-au-45-3480199",
   "prix": 126.0,
   "prix_txt": "126€",
@@ -1408,7 +1427,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/new-balance-509-mocha-3479294",
   "source": "Dealabs",
-  "titre": "Chaussures New balance 509 mocha",
+  "titre": "129° - Chaussures New balance 509 mocha",
   "url": "https://www.dealabs.com/bons-plans/new-balance-509-mocha-3479294",
   "prix": 63.0,
   "prix_txt": "63€",
@@ -1840,6 +1859,25 @@
   "ajoute": "2026-12-06T07:44:56+00:00",
   "rang": 2,
   "categorie": "Sacs et accessoires",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/casque-audio-sans-fil-bluetooth-nothing-headphone-a-reduction-active-du-bruit-3480399",
+  "source": "Dealabs",
+  "titre": "Casque Audio Nothing Headphone - Bluetooth, Réduction active du bruit, coloris pink / black / yellow",
+  "url": "https://www.dealabs.com/bons-plans/casque-audio-sans-fil-bluetooth-nothing-headphone-a-reduction-active-du-bruit-3480399",
+  "prix": 99.95,
+  "prix_txt": "99,95€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "99,95€ - Amazon AUTONOMIE : Nos ingénieurs ont intégré deux batteries principales pour offrir jusqu'à 135 heures d'autonomie, soit plus de cinq jours de lecture",
+  "ajoute": "2026-12-07T15:32:51+00:00",
+  "rang": 3,
+  "categorie": "High-tech",
   "score": 50
  },
  {
