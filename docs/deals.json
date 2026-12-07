@@ -1,5 +1,24 @@
 [
  {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/sac-a-dos-patagonia-fieldsmith-lid-pack-28l-3479939",
+  "source": "Dealabs",
+  "titre": "Sac à dos Patagonia Fieldsmith Lid Pack 28L",
+  "url": "https://www.dealabs.com/bons-plans/sac-a-dos-patagonia-fieldsmith-lid-pack-28l-3479939",
+  "prix": 69.9,
+  "prix_txt": "69,90€",
+  "etat": "Neuf",
+  "vendeur": "",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "69,90€ Une belle réduction sur le Fieldsmith Lid Pack 28L, un sac à dos polyvalent qui convient aussi bien aux déplacements quotidiens qu'aux sorties en extérie",
+  "ajoute": "2026-12-07T05:54:41+00:00",
+  "rang": 0,
+  "categorie": "Vêtements",
+  "score": 50
+ },
+ {
   "id": "dealabs:https://www.dealabs.com/bons-plans/veste-de-ski-millet-nallo-femme-3479885",
   "source": "Dealabs",
   "titre": "Veste de ski Millet Nallo femme - Beige, Taille L et XL (millet.com)",
@@ -344,7 +363,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/veste-blouson-a-capuche-jack-jones-divers-coloris-tailles-xs-au-xxl-3479610",
   "source": "Dealabs",
-  "titre": "116° - Veste blouson à capuche Jack & Jones - Divers coloris, tailles XS au XXL",
+  "titre": "121° - Veste blouson à capuche Jack & Jones - Divers coloris, tailles XS au XXL",
   "url": "https://www.dealabs.com/bons-plans/veste-blouson-a-capuche-jack-jones-divers-coloris-tailles-xs-au-xxl-3479610",
   "prix": 29.9,
   "prix_txt": "29,90€",
@@ -1121,25 +1140,6 @@
   "score": 50
  },
  {
-  "id": "dealabs:https://www.dealabs.com/bons-plans/veste-hiver-vtt-manches-longues-fitte-rockrider-bleu-nuit-taille-s-au-xxxl-3477479",
-  "source": "Dealabs",
-  "titre": "136° - Veste VTT Hiver à Manches Longues Fitté Rockrider - Bleu Nuit, Tailles du S au 3XL",
-  "url": "https://www.dealabs.com/bons-plans/veste-hiver-vtt-manches-longues-fitte-rockrider-bleu-nuit-taille-s-au-xxxl-3477479",
-  "prix": 39.99,
-  "prix_txt": "39,99€",
-  "etat": "Neuf",
-  "vendeur": "Decathlon",
-  "note_vendeur": null,
-  "image": "",
-  "alerte": true,
-  "remise": 0,
-  "info": "39,99€ - Decathlon Veste hiver VTT manches longues homme ROCKRIDER – Bleu nuit Continuez à rouler en VTT même lorsque les températures chutent avec cet...",
-  "ajoute": "2026-12-04T05:48:19+00:00",
-  "rang": 0,
-  "categorie": "Vêtements",
-  "score": 50
- },
- {
   "id": "dealabs:https://www.dealabs.com/bons-plans/new-balance-chaussure-de-trail-running-homme-new-balance-fresh-foam-x-garoe-v2-gris-bleu-3479923",
   "source": "Dealabs",
   "titre": "NEW BALANCE Chaussure de trail running homme, New Balance Fresh Foam x Garoe V2 gris bleu",
@@ -1275,7 +1275,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/chaussures-de-running-adidas-adizero-evo-sl-2-du-40-au-53-3479542",
   "source": "Dealabs",
-  "titre": "109° - Chaussures de running Adidas Adizero Evo SL 2 - Tailles du 40 au 53",
+  "titre": "111° - Chaussures de running Adidas Adizero Evo SL 2 - Tailles du 40 au 53",
   "url": "https://www.dealabs.com/bons-plans/chaussures-de-running-adidas-adizero-evo-sl-2-du-40-au-53-3479542",
   "prix": 121.13,
   "prix_txt": "121,13€",
@@ -1408,7 +1408,7 @@
  {
   "id": "dealabs:https://www.dealabs.com/bons-plans/sneakers-adidas-enfant-grand-court-gris-taille-29-au-40-3479267",
   "source": "Dealabs",
-  "titre": "Chaussures pour enfant Adidas Grand Court - gris, taille 29 au 40",
+  "titre": "103° - Chaussures pour enfant Adidas Grand Court - gris, taille 29 au 40",
   "url": "https://www.dealabs.com/bons-plans/sneakers-adidas-enfant-grand-court-gris-taille-29-au-40-3479267",
   "prix": 29.99,
   "prix_txt": "29,99€",
@@ -1418,7 +1418,7 @@
   "image": "",
   "alerte": true,
   "remise": 0,
-  "info": "29,99€ - Intersport Sneakers enfant Grand Court 00s Gris Caractéristiques : Tige : Basse Type de fermeture : Lacets Hauteur de la semelle : Plate La tige en suè",
+  "info": "29,99€ - Intersport Sneakers enfant Grand Court 00s Gris Caractéristiques : Tige : Basse Type de fermeture : </strong...",
   "ajoute": "2026-12-05T19:28:43+00:00",
   "rang": 1,
   "categorie": "Chaussures",
