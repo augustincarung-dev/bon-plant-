@@ -1862,25 +1862,6 @@
   "score": 50
  },
  {
-  "id": "dealabs:https://www.dealabs.com/bons-plans/sneakers-homme-yeezy-boost-cushioning-taille-40-3478825",
-  "source": "Dealabs",
-  "titre": "Sneakers homme Yeezy Boost Cushioning - Taille 40",
-  "url": "https://www.dealabs.com/bons-plans/sneakers-homme-yeezy-boost-cushioning-taille-40-3478825",
-  "prix": 33.0,
-  "prix_txt": "33€",
-  "etat": "Neuf",
-  "vendeur": "Sports Direct",
-  "note_vendeur": null,
-  "image": "",
-  "alerte": true,
-  "remise": 0,
-  "info": "33€ - Sports Direct • Technologie Boost pour l’amorti et la durabilité • Panneaux et construction respirants • Éléments translucides • Tige texturée • Forme mon",
-  "ajoute": "2026-12-04T22:12:01+00:00",
-  "rang": 1,
-  "categorie": "Chaussures",
-  "score": 50
- },
- {
   "id": "dealabs:https://www.dealabs.com/bons-plans/bonnet-pour-homme-hamuni-prime-3480296",
   "source": "Dealabs",
   "titre": "Bonnet d'hiver Hamuni en acrylique souple - 9 Coloris au choix (vendeur tiers)",
@@ -2144,6 +2125,25 @@
   "ajoute": "2026-12-04T23:51:13+00:00",
   "rang": 3,
   "categorie": "High-tech",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/lot-de-6-maillots-de-corps-homme-amazon-essentials-col-rond-manches-courtes-taille-xl-3480697",
+  "source": "Dealabs",
+  "titre": "Lot de 6 Maillots de corps Homme Amazon Essentials col rond manches courtes - taille XL",
+  "url": "https://www.dealabs.com/bons-plans/lot-de-6-maillots-de-corps-homme-amazon-essentials-col-rond-manches-courtes-taille-xl-3480697",
+  "prix": 12.43,
+  "prix_txt": "12,43€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "12,43€ - Amazon Lot de 6 Maillots de corps à col rond / manches courtes Slim Fit Homme Amazon Essentials T-shirt en jersey de coton doux. La coupe Slim Fit est ",
+  "ajoute": "2026-12-07T22:40:20+00:00",
+  "rang": 5,
+  "categorie": "Autres",
   "score": 50
  },
  {
