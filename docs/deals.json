@@ -1064,25 +1064,6 @@
   "score": 50
  },
  {
-  "id": "dealabs:https://www.dealabs.com/bons-plans/la-puffer-colombia-a-84eur-3478455",
-  "source": "Dealabs",
-  "titre": "Doudoune Colombia Puffect",
-  "url": "https://www.dealabs.com/bons-plans/la-puffer-colombia-a-84eur-3478455",
-  "prix": 83.99,
-  "prix_txt": "83,99€",
-  "etat": "Neuf",
-  "vendeur": "BSTN",
-  "note_vendeur": null,
-  "image": "",
-  "alerte": true,
-  "remise": 0,
-  "info": "83,99€ - BSTN La Puffer Colombia est à 84€ ! Avec le code Winter20",
-  "ajoute": "2026-12-04T12:27:49+00:00",
-  "rang": 0,
-  "categorie": "Vêtements",
-  "score": 50
- },
- {
   "id": "dealabs:https://www.dealabs.com/bons-plans/sneakers-adidas-gazelle-cuir-bleu-40-23-a-44-3480233",
   "source": "Dealabs",
   "titre": "Sneakers Adidas Gazelle - Cuir Bleu, 40 2/3 à 44",
@@ -1745,6 +1726,25 @@
   "ajoute": "2026-12-04T13:47:18+00:00",
   "rang": 1,
   "categorie": "Chaussures",
+  "score": 50
+ },
+ {
+  "id": "dealabs:https://www.dealabs.com/bons-plans/bonnet-pour-homme-hamuni-prime-3480296",
+  "source": "Dealabs",
+  "titre": "Bonnet d'hiver Hamuni en acrylique souple - 9 Coloris au choix (vendeur tiers)",
+  "url": "https://www.dealabs.com/bons-plans/bonnet-pour-homme-hamuni-prime-3480296",
+  "prix": 5.0,
+  "prix_txt": "5€",
+  "etat": "Neuf",
+  "vendeur": "Amazon",
+  "note_vendeur": null,
+  "image": "",
+  "alerte": true,
+  "remise": 0,
+  "info": "5€ - Amazon Économisez 50 % au moment de passer la commande. À propos de cet article Bonnet d'hiver thermique : notre bonnet tricoté offre un excellent effet de",
+  "ajoute": "2026-12-07T12:59:24+00:00",
+  "rang": 2,
+  "categorie": "Sacs et accessoires",
   "score": 50
  },
  {
